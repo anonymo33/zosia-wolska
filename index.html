@@ -3,71 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Explosão ZOSIA WOLSKA</title>
+    <title>ZOSIA WOLSKA</title>
     <style>
-        /* Estilo do corpo da página */
         body {
             margin: 0;
             padding: 0;
             font-family: 'Arial', sans-serif;
             overflow: hidden;
-            height: 100vh; /* Preenche toda a tela */
+            height: 100vh;
             display: flex;
             justify-content: center;
             align-items: center;
-            background-color: red; /* Cor inicial do fundo */
+            background-color: red;
             background-image: url('64c54836-a201-4432-a3a4-497e394e567b.gif');
-            background-size: cover; /* Faz com que o GIF cubra toda a tela */
-            animation: backgroundFlash 0.1s infinite alternate; /* Animação de fundo piscando */
+            background-size: cover;
+            animation: backgroundFlash 0.1s infinite alternate;
         }
 
-        /* Animação de fundo piscando entre vermelho e branco */
         @keyframes backgroundFlash {
-            0% {
-                background-color: red;
-            }
-            100% {
-                background-color: white;
-            }
+            0% { background-color: red; }
+            100% { background-color: white; }
         }
 
-        /* Estilo para o título ZOSIA WOLSKA */
         #title {
             font-size: 100px;
             color: black;
             font-weight: bold;
             text-align: center;
-            animation: colorChange 1s infinite alternate; /* Animação de mudança de cor */
-            z-index: 10; /* Coloca o título acima do fundo */
+            animation: colorChange 1s infinite alternate;
+            z-index: 10;
         }
 
-        /* Animação para a mudança de cor do texto */
         @keyframes colorChange {
-            0% {
-                color: red;
-            }
-            25% {
-                color: blue;
-            }
-            50% {
-                color: yellow;
-            }
-            75% {
-                color: green;
-            }
-            100% {
-                color: purple;
-            }
+            0% { color: red; }
+            25% { color: blue; }
+            50% { color: yellow; }
+            75% { color: green; }
+            100% { color: purple; }
         }
 
-        /* Responsividade para telas menores */
-        @media (max-width: 768px) {
-            #title {
-                font-size: 60px;
-            }
-        }
-
-        /* Estilo dos flocos de neve */
         .snowflake {
             position: absolute;
             top: -10px;
@@ -80,41 +54,36 @@
         }
 
         @keyframes fall {
-            0% {
-                transform: translateY(-10px);
-            }
-            100% {
-                transform: translateY(100vh); /* Faz os flocos caírem até o fundo */
-            }
+            0% { transform: translateY(-10px); }
+            100% { transform: translateY(100vh); }
         }
     </style>
 </head>
 <body>
 
-    <!-- Título centralizado -->
     <div id="title">ZOSIA WOLSKA</div>
 
-    <!-- Flocos de neve serão gerados aqui via JavaScript -->
     <script>
-        // Função para gerar flocos de neve
         function createSnowflakes() {
-            const numberOfFlakes = 100; // Quantidade de flocos de neve
+            const numberOfFlakes = 100;
             const body = document.body;
 
             for (let i = 0; i < numberOfFlakes; i++) {
                 const snowflake = document.createElement('div');
                 snowflake.classList.add('snowflake');
-                snowflake.innerHTML = '❄'; // Símbolo de floco de neve
-                snowflake.style.left = `${Math.random() * 100}vw`; // Posição horizontal aleatória
-                snowflake.style.animationDuration = `${Math.random() * 5 + 5}s`; // Duração de queda aleatória
+                snowflake.innerHTML = '❄';
+                snowflake.style.left = `${Math.random() * 100}vw`;
+                snowflake.style.animationDuration = `${Math.random() * 5 + 5}s`;
 
                 body.appendChild(snowflake);
             }
         }
 
-        // Chama a função para criar os flocos de neve
         createSnowflakes();
     </script>
 
-</body>
-</html>
+    <audio autoplay loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mp3">
+    Seu navegador não suporta o formato de áudio.
+</audio>
+
